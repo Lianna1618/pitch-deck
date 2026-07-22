@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html class="light" lang="hy">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ararat AI Education — Pitch Deck</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f2f4f6",
+                    "outline": "#74777f",
+                    "surface-container-high": "#e6e8ea",
+                    "tertiary-container": "#343636",
+                    "on-secondary-fixed": "#001b3f",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#eceef0",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "secondary": "#255dad",
+                    "outline-variant": "#c4c6cf",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-secondary-fixed-variant": "#00458f",
+                    "on-surface": "#191c1e",
+                    "inverse-primary": "#adc7f7",
+                    "tertiary": "#1f2121",
+                    "surface-tint": "#455f88",
+                    "primary": "#002045",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "primary-container": "#1a365d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "inverse-surface": "#2d3133",
+                    "on-tertiary-container": "#9e9f9f",
+                    "secondary-container": "#79a9fd",
+                    "inverse-on-surface": "#eff1f3",
+                    "secondary-fixed-dim": "#abc7ff",
+                    "surface": "#f7f9fb",
+                    "on-secondary-container": "#003c7e",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#191c1e",
+                    "surface-container-highest": "#e0e3e5",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#d7e2ff",
+                    "on-primary-fixed": "#001b3c",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-surface-variant": "#43474e",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "background": "#f7f9fb",
+                    "on-primary-container": "#86a0cd",
+                    "surface-dim": "#d8dadc",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#d6e3ff",
+                    "primary-fixed-dim": "#adc7f7",
+                    "surface-bright": "#f7f9fb",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-tablet": "40px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "gutter": "32px",
+                    "margin-desktop": "80px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Be Vietnam Pro"],
+                    "body-md": ["Atkinson Hyperlegible Next"],
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-lg": ["Be Vietnam Pro"],
+                    "body-lg": ["Atkinson Hyperlegible Next"],
+                    "headline-md": ["Be Vietnam Pro"],
+                    "headline-lg-mobile": ["Be Vietnam Pro"],
+                    "caption": ["Atkinson Hyperlegible Next"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "caption": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    
+}catch(_e){}</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card, .glass-panel, .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .inner-glow {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(37, 93, 173, 0.2);
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .image-shadow {
+            box-shadow: 0 20px 60px -10px rgba(26, 54, 93, 0.15);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0, 32, 69, 0.4) 0%, rgba(0, 32, 69, 0.8) 100%);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        @media (max-width: 1024px) {
+            .bento-grid {
+                display: flex;
+                flex-direction: column;
+            }
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .slide-section {
+            position: relative;
+            scroll-margin-top: 6rem;
+        }
+        .slide-section:not(:first-of-type) {
+            border-top: 1px solid rgba(196, 198, 207, 0.35);
+        }
+        #pitch-nav .nav-link.active {
+            background-color: var(--tw-bg-opacity, 1) rgb(26 54 93 / var(--tw-bg-opacity, 1));
+            background-color: #1a365d;
+            color: #86a0cd;
+            font-weight: 600;
+        }
+    
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest/70 backdrop-blur-xl border-b border-white/20 shadow-[0_10px_40px_0_rgba(26,54,93,0.05)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">menu_book</span>
+<span class="font-display-lg text-headline-md font-bold tracking-tight text-primary">AI EDU</span>
+</div>
+<button id="nav-toggle" class="lg:hidden material-symbols-outlined text-on-surface" aria-label="Toggle navigation">menu</button>
+<button class="hidden md:inline-flex bg-primary text-on-primary px-6 py-2 rounded-xl font-body-md font-semibold hover:bg-primary-container transition-all active:scale-95">Contact</button>
+</div>
+</header>
+
+<!-- Side Navigation Drawer (Pitch Navigator, shared across every slide) -->
+<aside id="pitch-nav" class="fixed left-0 top-0 h-full w-72 bg-surface-container-low border-r border-outline-variant/20 shadow-xl z-40 hidden lg:flex flex-col py-24 transition-transform duration-300">
+<div class="px-6 mb-8">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-outline">Pitch Navigator</span>
+</div>
+<nav class="flex-1 overflow-y-auto space-y-1">
+<a href="#slide-intro" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-intro"><span class="material-symbols-outlined">menu_book</span><span class="font-body-md text-body-md">Intro</span></a>
+<a href="#slide-problem" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-problem"><span class="material-symbols-outlined">report_problem</span><span class="font-body-md text-body-md">The Problem</span></a>
+<a href="#slide-smartbook" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-smartbook"><span class="material-symbols-outlined">auto_stories</span><span class="font-body-md text-body-md">Smart Book</span></a>
+<a href="#slide-platforms" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-platforms"><span class="material-symbols-outlined">devices</span><span class="font-body-md text-body-md">Platforms</span></a>
+<a href="#slide-arhistory" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-arhistory"><span class="material-symbols-outlined">history_edu</span><span class="font-body-md text-body-md">AR History</span></a>
+<a href="#slide-fieldtrips" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-fieldtrips"><span class="material-symbols-outlined">travel_explore</span><span class="font-body-md text-body-md">Field Trips</span></a>
+<a href="#slide-biolab" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-biolab"><span class="material-symbols-outlined">science</span><span class="font-body-md text-body-md">Bio-Lab</span></a>
+<a href="#slide-geomaps" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-geomaps"><span class="material-symbols-outlined">map</span><span class="font-body-md text-body-md">Geo-Maps</span></a>
+<a href="#slide-inclusive" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-inclusive"><span class="material-symbols-outlined">accessibility_new</span><span class="font-body-md text-body-md">Inclusive Education</span></a>
+<a href="#slide-usage" class="nav-link flex items-center gap-4 px-4 py-3 mx-2 my-1 rounded-lg text-on-surface-variant hover:bg-surface-variant/50 transition-colors" data-target="slide-usage"><span class="material-symbols-outlined">auto_awesome</span><span class="font-body-md text-body-md">Usage Examples</span></a>
+</nav>
+</aside>
+
+<div id="slides">
+<section id="slide-intro" class="slide-section lg:ml-72 min-h-screen pt-14 md:pt-20" data-slide-index="1" data-slide-label="Intro">
+<!-- Slide 1: Hero Section -->
+<section class="relative h-[calc(100vh-56px)] md:h-[calc(100vh-80px)] w-full overflow-hidden flex items-center">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Modern AI Education Concept" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy24r6T_HhikFtXssip6u9eQSw8dZikUVSO_88rO4YclhB4NMfxqc7qrBdaP1pRJmUWJO0Qw2r3fQ0Zzsjnf-qkSlanqP_JIEIOvdv1cMf_eoHh8elJZK4q9f3eTpKyqtCwE2omH2ITNmWaWjVHmIR5y5rr9aqV2td1I0rtUVVkCoPKtxsswnXyYwz5tZL-3DGN43eJFLhsljy-YgUKXXVW_g_aZxc5I7f9QrrAai1UJuUYvIA5znqUQ"/>
+<div class="absolute inset-0 hero-gradient z-10"></div>
+</div>
+<!-- Content Container -->
+<div class="relative z-20 px-margin-mobile md:px-margin-desktop w-full max-w-4xl animate-fade-in-up">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-secondary/30 backdrop-blur-md rounded-full mb-6 border border-white/20">
+<span class="material-symbols-outlined text-white text-[16px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-caps text-white text-[10px] uppercase tracking-widest">Կրթական նորարարություն</span>
+</div>
+<h1 class="font-display-lg text-white mb-4 leading-[1.1] text-[32px] md:text-headline-lg lg:text-display-lg">
+                    AI ինտերակտիվ <br class="hidden sm:block"/> դպրոցական գրքեր
+                </h1>
+<p class="font-body-md md:font-body-lg text-white/90 max-w-2xl mb-10 border-l-2 md:border-l-4 border-secondary pl-4 md:pl-6 leading-relaxed">
+                    The Future of Education in Armenia<br/>
+<span class="font-medium text-white/60 text-sm md:text-base">Կրթության ապագան Հայաստանում</span>
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="group flex items-center justify-center gap-3 bg-white text-primary px-6 py-3.5 md:px-8 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-secondary hover:text-white transition-all duration-300 shadow-xl">
+                        Տեսլականը
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="flex items-center justify-center gap-3 bg-white/10 backdrop-blur-xl border border-white/20 text-white px-6 py-3.5 md:px-8 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-white/20 transition-all duration-300">
+                        Դիտել հոլովակը
+                        <span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-1 text-white/40 animate-bounce">
+<span class="font-label-caps text-[9px] tracking-[0.2em] uppercase">Scroll</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline-variant/20 w-full py-6 md:py-8">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-6">
+<div class="flex items-center gap-2 text-center md:text-left">
+<p class="font-caption text-outline text-xs md:text-sm leading-relaxed">© 2024 Ararat AI Interactive Education.<br class="sm:hidden"/> Բոլոր իրավունքները պաշտպանված են:</p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+<a class="font-caption text-outline hover:text-secondary text-xs transition-all" href="#">Ներդրողներ</a>
+<a class="font-caption text-outline hover:text-secondary text-xs transition-all" href="#">ԿԳՄՍ նախարարություն</a>
+<a class="font-caption text-outline hover:text-secondary text-xs transition-all" href="#">Գաղտնիություն</a>
+</div>
+</div>
+</footer>
+
+</section>
+
+<section id="slide-problem" class="slide-section lg:ml-72 pt-32 pb-margin-desktop min-h-screen px-margin-mobile md:px-margin-tablet lg:px-margin-desktop flex items-center justify-center" data-slide-index="2" data-slide-label="The Problem">
+<div class="max-w-container-max w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left Side: Content Blocks -->
+<div class="lg:col-span-6 space-y-10">
+<div class="space-y-4">
+<span class="font-label-caps text-label-caps uppercase tracking-[0.2em] text-secondary-container bg-secondary-container/10 px-4 py-2 rounded-full border border-secondary-container/20">Slide 2: Addressing the Challenge</span>
+<h1 class="font-display-lg text-display-lg text-primary max-w-lg leading-tight">Լուծումներ</h1>
+</div>
+<!-- Problem Card -->
+<div class="group relative bg-white p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-surface-container-high inner-glow transition-all duration-500 hover:shadow-xl hover:-translate-y-1" style="--mouse-x: 346px; --mouse-y: 343px;">
+<div class="flex items-start gap-5">
+<div class="p-3 rounded-xl bg-error/5 text-error">
+<span class="material-symbols-outlined text-3xl">sentiment_dissatisfied</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-primary">Խնդիրը</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                                Պասիվ ուսումնական նյութերը առաջացնում են հետաքրքրության կորուստ և ակադեմիական առաջադիմության անկում:
+                            </p>
+</div>
+</div>
+</div>
+<!-- Solution Card (Highlight) -->
+<div class="group relative glass-card p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-primary/10 inner-glow transition-all duration-500 hover:shadow-2xl overflow-hidden" style="--mouse-x: 243px; --mouse-y: 0.83331298828125px;">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full -mr-16 -mt-16 blur-3xl"></div>
+<div class="flex items-start gap-5 relative z-10">
+<div class="p-3 rounded-xl bg-secondary/10 text-secondary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+</div>
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md text-secondary">Լուծումը</h3>
+<p class="font-body-lg text-body-lg text-primary font-medium leading-relaxed">
+                                Մեր AI լուծումը ուսուցումը դարձնում է ակտիվ, դինամիկ և ինտերակտիվ, վերածելով յուրաքանչյուր դասը հետաքրքիր ճամփորդության:
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side: Visual Asset -->
+<div class="lg:col-span-6 relative aspect-[4/3] group">
+<!-- Decorative Layer -->
+<div class="absolute -inset-4 bg-secondary/5 rounded-[40px] blur-2xl group-hover:bg-secondary/10 transition-colors duration-700"></div>
+<!-- Main Image Container -->
+<div class="relative w-full h-full rounded-[32px] overflow-hidden shadow-2xl border-4 border-white/50 bg-surface-container">
+<img alt="A young Armenian student sitting in a modern classroom, looking visibly bored and detached while staring at an old, heavy paper book. Above his head, glowing blue question mark icons float, symbolizing confusion and lack of engagement. The background is a bright, high-key school environment with high-end furniture and soft lighting, maintaining a premium academic aesthetic." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ6l7bxo4Rf1YFdHSIpBSqodFG6ACr164Baq8GEdZhKXXe2RYbYiSrAiQvZIizgBwD82kFNuSf6t4iVpwuwg_a5Ggky6ElgsBToM9X_olfwB-p8SDRtIm8NDk9aSd0a7itWOMULCIL0U3chvQNSrS5CtQxMNdeT7XBwnHHOlFKTmtPONg5tRYsC9ezKn2O5skWuh0tLnwQ-GrQP6diK_X3j0651jUo8JU_rsa_DnO90z4PScTN0v5Q0A">
+<!-- Overlay Label -->
+<div class="absolute bottom-6 left-6 right-6 p-6 glass-card rounded-2xl flex items-center justify-between">
+<div>
+<p class="font-label-caps text-label-caps text-outline mb-1 uppercase tracking-wider">Դասարանային իրականություն</p>
+<p class="font-body-md text-body-md font-bold text-primary italic">«Ինչու՞ է սա այսքան անհետաքրքիր...»</p>
+</div>
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<div class="w-2 h-2 rounded-full bg-error/30"></div>
+<div class="w-2 h-2 rounded-full bg-error/30"></div>
+</div>
+</div>
+</div>
+<!-- Floating AI Badge -->
+<div class="absolute -top-6 -right-6 bg-white p-6 rounded-3xl shadow-xl border border-surface-container-high flex flex-col items-center gap-2 transform rotate-6 hover:rotate-0 transition-transform duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: &quot;FILL&quot; 1;">psychology</span>
+<span class="font-label-caps text-label-caps text-primary font-bold">AI ENHANCED</span>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="slide-smartbook" class="slide-section pt-32 pb-20 px-margin-mobile md:px-margin-desktop lg:ml-72" data-slide-index="3" data-slide-label="Smart Book">
+        <div class="max-w-container-max mx-auto">
+            <!-- Header Section -->
+            <section class="mb-16 fade-in-up" style="opacity: 0;">
+                <span class="font-label-caps text-label-caps text-secondary font-bold tracking-widest uppercase mb-4 block">Product Showcase</span>
+                <h2 class="font-display-lg text-headline-lg md:text-display-lg text-primary leading-tight mb-6">
+                    Մեր հիմնական ապրանքը:
+                </h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Բացահայտեք հայկական կրթության ապագան Smart Book-ի միջոցով՝ նորարարական հիբրիդային լուծում, որը միավորում է ֆիզիկական դասագրքերն ու ինտերակտիվ 3D սիմուլյացիաները։</p>
+            </section>
+
+            <!-- Main Feature Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-24">
+                <!-- Visual Component -->
+                <div class="lg:col-span-8 relative group">
+                    <div class="absolute -inset-4 bg-primary/5 rounded-[40px] blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                    <div class="relative rounded-[32px] overflow-hidden image-shadow border border-white bg-white p-4" style="transition: transform 0.1s ease-out; transform: rotateY(1.7deg) rotateX(-26.8deg);">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3CbO9AFQ41Iwf-hcgWsIx55YC9nG0uPEXefD49XiWNUSv4HxSt55P_XEQJ3NNqGOwibIYY4dsBsq9jK4Mm0DsDDhEVsUjvoEUgACqoHj3KUSWVGsX5FhPKCempA8V9ka6y1Pvusp2e-Z8wSPd9QpDOnAbao2APhC7mYpXoDmoGMoCJr_OwQqLKLyGNnmklb2CSDgy05idIcwrRuT_8EORGOvsxBy8ytM3hN6hagjqenn69US3I_H9QQ" alt="A high-end product shot featuring a physical textbook titled Biology: Living Systems placed next to a sleek modern tablet displaying a glowing, interactive 3D model of a human heart. The tablet is being used with a white digital stylus, highlighting the hybrid learning experience. The setting is a clean, minimalist white environment with soft high-key lighting that emphasizes a premium academic aesthetic." class="w-full h-auto rounded-2xl">
+                    </div>
+                    
+                    <!-- Decorative Elements -->
+                    <div class="absolute -bottom-6 -right-6 glass-panel p-6 rounded-2xl shadow-xl hidden md:block max-w-xs animate-bounce" style="animation-duration: 3s;">
+                        <div class="flex items-center gap-3 mb-2">
+                            <div class="w-2 h-2 rounded-full bg-secondary animate-pulse"></div>
+                            <span class="font-label-caps text-secondary">Active Simulation</span>
+                        </div>
+                        <p class="font-caption text-caption text-on-surface-variant">Real-time AR rendering syncs with physical page turning.</p>
+                    </div>
+                </div>
+
+                <!-- Textual Content / Bento Feature -->
+                <div class="lg:col-span-4 flex flex-col gap-6">
+                    <div class="bg-surface-container-lowest p-8 rounded-[24px] image-shadow border border-white/40">
+                        <span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-3">Իմաստուն Գիրք</h3>
+                        <p class="font-body-md text-body-md text-outline">Մեր «Smart Book» համակարգը օգտագործում է համակարգչային տեսողության տեխնոլոգիա՝ ճանաչելու աշակերտի կարդացած էջը և անմիջապես ցուցադրելու 3D մոդելներ պլանշետի վրա։</p>
+                    </div>
+
+                    <div class="bg-primary p-8 rounded-[24px] text-on-primary shadow-lg hover:shadow-primary/20 transition-all cursor-default">
+                        <h4 class="font-headline-md text-headline-md mb-2">94%</h4>
+                        <p class="font-body-md text-body-md opacity-80">Բարդ առարկաների՝ օրինակ կենսաբանության և ֆիզիկայի, ավելի լավ յուրացում։</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-surface-container p-6 rounded-[24px] flex flex-col items-center text-center gap-2">
+                            <span class="material-symbols-outlined text-primary">touch_app</span>
+                            <span class="font-label-caps text-on-surface-variant">Interactive</span>
+                        </div>
+                        <div class="bg-surface-container p-6 rounded-[24px] flex flex-col items-center text-center gap-2">
+                            <span class="material-symbols-outlined text-primary">sync</span>
+                            <span class="font-label-caps text-on-surface-variant">Seamless</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Features Section -->
+            <section class="grid grid-cols-1 md:grid-cols-3 gap-8 fade-in-up" style="opacity: 0;">
+                <div class="flex flex-col gap-4">
+                    <div class="h-1 w-12 bg-secondary rounded-full"></div>
+                    <h4 class="font-headline-md text-headline-md text-primary">Ինտերակտիվ դիզայն</h4>
+                    <p class="font-body-md text-body-md text-outline">Գրքի շոշափելի փորձը միավորվում է թվային աշխարհի անսահման հնարավորությունների հետ։ Առանց հատուկ ակնոցների՝ միայն բնական և ինտերակտիվ ուսուցման ընթացք։</p>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <div class="h-1 w-12 bg-secondary rounded-full"></div>
+                    <h4 class="font-headline-md text-headline-md text-primary">AI-ով ստեղծվող բովանդակություն</h4>
+                    <p class="font-body-md text-body-md text-outline">Բովանդակությունը հարմարեցվում է աշակերտի մակարդակին՝ յուրաքանչյուր էջում հասանելի ինտեգրված AI ուսուցչի միջոցով տրամադրելով հուշումներ և ավելի խորքային բացատրություններ։</p>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <div class="h-1 w-12 bg-secondary rounded-full"></div>
+                    <h4 class="font-headline-md text-headline-md text-primary">Տեղայնացված մոտեցում</h4>
+                    <p class="font-body-md text-body-md text-outline">Հատուկ մշակված հայկական կրթական ծրագրի համար՝ ապահովելով մշակութային համապատասխանություն և կրթական հաստատությունների պահանջներին համապատասխանեցում։</p>
+                </div>
+            </section>
+        </div>
+    
+</section>
+
+<section id="slide-platforms" class="slide-section lg:ml-72 pt-32 min-h-screen px-margin-mobile md:px-margin-desktop" data-slide-index="4" data-slide-label="Platforms">
+<!-- Content Container -->
+<div class="max-w-container-max mx-auto">
+<!-- Headline Section -->
+<section class="mb-16">
+<div class="flex items-center gap-4 mb-4">
+<span class="w-12 h-1 bg-secondary rounded-full"></span>
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-secondary">Slide 4</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary mb-6 max-w-3xl leading-none">ԲՊՀԱ</h1>
+<p class="font-body-lg text-body-lg text-outline max-w-2xl">
+                    Մեր էկոհամակարգը նախագծված է ապահովելու անխափան կրթական փորձ բոլոր սարքերում՝ թույլ տալով ուսանողներին անցում կատարել դասասենյակից տուն առանց կոնտենտի կորստի:
+                </p>
+</section>
+<!-- Visual Showcase: Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-24">
+<!-- Desktop Mockup Module -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-[24px] bg-white shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white/40 p-8 flex flex-col items-center justify-center min-h-[500px]">
+<div class="absolute inset-0 bg-gradient-to-tr from-surface-container-low to-transparent opacity-50"></div>
+<!-- Mockup Container -->
+<div class="relative z-10 w-full max-w-3xl device-mockup">
+<!-- Laptop Frame -->
+<div class="rounded-t-2xl border-[12px] border-inverse-surface shadow-2xl bg-white overflow-hidden aspect-[16/10]">
+<div class="w-full h-6 bg-surface-container flex items-center px-4 gap-1.5 border-b border-outline-variant/30">
+<div class="w-2.5 h-2.5 rounded-full bg-error/40"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-secondary-container"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-outline-variant"></div>
+</div>
+<div class="relative h-full">
+<img class="w-full h-full object-cover" data-alt="A premium high-fidelity interface of an Armenian AI textbook on a modern laptop screen. The interface shows interactive 3D physics models, clean typography in Armenian, and a sophisticated sidebar navigation. The lighting is soft and professional, highlighting a clean academic workspace with a minimalist light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVii3TvgnlZgII6ZV1i8p-CWMz8JDYzEvQo8TKwGPrscjNDDNtn1jIVBxMaWq9mkMREEujCg9ua0vRNOMvkmFhCn-r-I4KqT2PjHF5z-TPZLHaf1fSugwU20WIFVMQgwuFVEPtOOY649UWrhjiYtYhVPbPKh8KdzgEX7pfFP5WBoY2xC0o_D9T6_JiHFXSWJMK8Hnc-BpL2dtbY6s-xKpxOscMp-cs4spKxmHk6DAGQhyBvQBHTui8rQ">
+<!-- Glass Overlay Content -->
+<div class="absolute bottom-8 right-8 w-48 glass-panel p-4 rounded-xl shadow-lg">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-sm">auto_awesome</span>
+<span class="text-[10px] font-bold text-primary">AI ANALYTICS</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-3/4 rounded-full transition-all duration-1000"></div>
+</div>
+<span class="text-[10px] text-outline mt-1 block">Progress: 75%</span>
+</div>
+</div>
+</div>
+<div class="h-4 w-[110%] -ml-[5%] bg-inverse-surface rounded-b-xl relative z-20"></div>
+<div class="h-2 w-32 mx-auto bg-outline/20 rounded-b-xl"></div>
+</div>
+</div>
+<!-- Mobile Mockup Module -->
+<div class="md:col-span-4 bg-primary-container rounded-[24px] p-8 flex flex-col items-center justify-between shadow-2xl overflow-hidden relative">
+<div class="absolute inset-0 overflow-hidden">
+<div class="absolute -top-1/2 -right-1/2 w-full h-full bg-secondary/10 blur-[100px] rounded-full"></div>
+</div>
+<div class="relative z-10 text-center mb-8">
+<span class="font-label-caps text-label-caps text-on-primary-container/80 tracking-widest uppercase">Mobile Experience</span>
+<h3 class="font-headline-md text-headline-md text-white mt-2">Սովորեք շարժման մեջ</h3>
+</div>
+<div class="relative z-10 w-48 h-[400px] device-mockup">
+<!-- Phone Frame -->
+<div class="w-full h-full border-[8px] border-inverse-surface rounded-[40px] shadow-2xl bg-white overflow-hidden relative">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-20 h-6 bg-inverse-surface rounded-b-2xl z-20 flex items-center justify-center">
+<div class="w-8 h-1 bg-white/10 rounded-full"></div>
+</div>
+<img class="w-full h-full object-cover" data-alt="A sleek smartphone displaying a mobile-optimized version of the Ararat AI education app. The screen features a vertical feed of interactive lessons, vibrant subject icons like Physics and Bio-Lab, and a clean user profile section. The design language is consistent with the desktop version, using a white background and deep blue Armenian typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMROshbwSan3doPG7HPFuRp9VhQvWYBcgqDvvhMkj0AqlPpxvBGdfIkiddMpwSAizdIyVZu3ckJo0XyBD3CxbB1i-bmQaSxkOLUM7ovvFqG5FfFx7db60jRQ4wdlSdRVCBzesRkeC6MwjuNj9TMRkAVEKK7ul1jqILxApAdXeT74lqz4eT_p3meg6D3oqI3EQCuyHJS5fjY6K0oWeJcCSCgp8hqV26e15Qgh26f74wxFw4_jlOTOR4JA">
+</div>
+</div>
+<div class="relative z-10 w-full mt-8">
+<button class="w-full bg-white/10 hover:bg-white/20 text-white border border-white/20 py-4 rounded-2xl font-semibold transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">download</span>
+                            App Store &amp; Play Store
+                        </button>
+</div>
+</div>
+<!-- Sync Feature Module -->
+<div class="md:col-span-6 bg-white rounded-[24px] border border-outline-variant/20 p-8 shadow-[0_10px_40px_0_rgba(26,54,93,0.05)]">
+<div class="flex items-start gap-6">
+<div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-3xl">sync</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-2">Ակնթարթային սինխրոնացում</h4>
+<p class="font-body-md text-outline">
+                                Ձեր բոլոր նշումներն ու առաջընթացը սինխրոնացվում են ակնթարթորեն: Սկսեք պլանշետով, շարունակեք համակարգչով՝ առանց ընդհատման:
+                            </p>
+</div>
+</div>
+</div>
+<!-- Connectivity Module -->
+<div class="md:col-span-6 bg-white rounded-[24px] border border-outline-variant/20 p-8 shadow-[0_10px_40px_0_rgba(26,54,93,0.05)]">
+<div class="flex items-start gap-6">
+<div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-3xl">cloud_off</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-primary mb-2">Օֆլայն հասանելիություն</h4>
+<p class="font-body-md text-outline">
+                                Սովորեք նույնիսկ առանց ինտերնետի: Ներբեռնեք դասերը և շարունակեք կրթությունը ցանկացած վայրում, ցանկացած պահի:
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Stats Grid (Micro-Interactions) -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-gutter mb-24 py-12 border-y border-outline-variant/20">
+<div class="flex flex-col items-center justify-center text-center group cursor-default">
+<div class="font-display-lg text-headline-lg text-primary group-hover:scale-110 transition-transform duration-300">100%</div>
+<div class="font-label-caps text-label-caps text-outline uppercase mt-2">Cloud Based</div>
+</div>
+<div class="flex flex-col items-center justify-center text-center group cursor-default">
+<div class="font-display-lg text-headline-lg text-primary group-hover:scale-110 transition-transform duration-300">0.2s</div>
+<div class="font-label-caps text-label-caps text-outline uppercase mt-2">Latency</div>
+</div>
+<div class="flex flex-col items-center justify-center text-center group cursor-default">
+<div class="font-display-lg text-headline-lg text-primary group-hover:scale-110 transition-transform duration-300">4K</div>
+<div class="font-label-caps text-label-caps text-outline uppercase mt-2">Resolution</div>
+</div>
+<div class="flex flex-col items-center justify-center text-center group cursor-default">
+<div class="font-display-lg text-headline-lg text-primary group-hover:scale-110 transition-transform duration-300">24/7</div>
+<div class="font-label-caps text-label-caps text-outline uppercase mt-2">Support</div>
+</div>
+</section>
+</div>
+
+</section>
+
+<section id="slide-arhistory" class="slide-section lg:ml-72 flex-1 mt-20 p-8 md:p-12 lg:p-16 flex flex-col items-center justify-center min-h-[calc(100vh-160px)]" data-slide-index="5" data-slide-label="AR History">
+<div class="max-w-container-max w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Content Block -->
+<div class="lg:col-span-5 flex flex-col gap-unit">
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full font-label-caps text-label-caps tracking-widest uppercase">Slide 5</span>
+<span class="bg-primary/5 text-primary-container px-3 py-1 rounded-full font-label-caps text-label-caps tracking-widest uppercase">History immersion</span>
+</div>
+<h2 class="font-display-lg text-headline-lg lg:text-display-lg text-primary leading-tight mb-6"><span class="text-secondary">Պատմություն</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                    Վերապրեք Հայաստանի փառահեղ անցյալը առաջադեմ AI և AR տեխնոլոգիաների միջոցով: Տեսեք, թե ինչպես է Տիգրան Մեծի դարաշրջանը կյանքի կոչվում հենց ձեր աչքերի առաջ:
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+<div class="glass-card p-6 rounded-2xl shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border-l-4 border-secondary" style="transform: translateY(0px); transition: transform 0.3s;">
+<span class="material-symbols-outlined text-secondary mb-2">visibility</span>
+<h4 class="font-headline-md text-headline-md text-primary mb-2">4K Ռեալիզմ</h4>
+<p class="font-body-md text-on-surface-variant">Հայկական միջավայրի բարձրակարգ մանրամասնություն:</p>
+</div>
+<div class="glass-card p-6 rounded-2xl shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border-l-4 border-secondary" style="transform: translateY(0px); transition: transform 0.3s;">
+<span class="material-symbols-outlined text-secondary mb-2">psychology</span>
+<h4 class="font-headline-md text-headline-md text-primary mb-2">AI Գիդեր</h4>
+<p class="font-body-md text-on-surface-variant">Ինտերակտիվ երկխոսություն պատմական հերոսների հետ:</p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-2xl font-body-md font-bold shadow-lg hover:bg-primary transition-all active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-original-icon="play_circle">play_circle</span>
+                        Սկսել Դասը
+                    </button>
+<button class="border-2 border-secondary text-secondary px-8 py-4 rounded-2xl font-body-md font-bold hover:bg-secondary/5 transition-all active:scale-95 text-center">
+                        Մանրամասներ
+                    </button>
+</div>
+</div>
+<!-- Visual Block -->
+<div class="lg:col-span-7 relative group mt-8 lg:mt-0">
+<div class="absolute -inset-4 bg-gradient-to-tr from-secondary/20 to-primary/10 rounded-[32px] blur-3xl opacity-50 group-hover:opacity-75 transition-opacity"></div>
+<div class="relative overflow-hidden rounded-[24px] shadow-2xl border-4 border-white/50 aspect-video lg:aspect-square xl:aspect-video">
+<img alt="Cinematic representation of King Tigran the Great sitting on his golden throne in a historic Armenian hall." class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5yKaCFSNZ2wLcLxP6QOQr2AYsaJlJQWsSA4jEVHZMvwqyLtP2ia2QkQzzbbkXM3kAj_wxsQfvS2t970CSwAjdLqO77Kltaq1_M52GfSSy0ex-y2x8bo4BGPSrCXD0JOhbi9RXNqNRWOitXRkKH7ObfCT5_sCb846836BJoGBPglvg6WeZSq5WqkfZNcBj6yj11-hnvWyOrODai0GZx-3JKQAqXTxtzUxW2Yb7u4UfFmLrrHe8elEM1A">
+<!-- Overlay Interaction UI -->
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end gap-2">
+<div class="glass-card p-3 rounded-xl flex items-center gap-3 backdrop-blur-md bg-white/20 border border-white/30 max-w-[70%]" style="transform: translateY(0px); transition: transform 0.3s;">
+<div class="w-10 h-10 shrink-0 rounded-full bg-secondary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-lg">view_in_ar</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-caps text-[10px] text-primary uppercase truncate">Active AR Mode</p>
+<p class="font-body-md font-bold text-sm truncate">Artaxata, 69 BC</p>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<div class="w-9 h-9 rounded-full backdrop-blur-md bg-white/20 border border-white/30 flex items-center justify-center cursor-pointer hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">zoom_in</span>
+</div>
+<div class="w-9 h-9 rounded-full backdrop-blur-md bg-white/20 border border-white/30 flex items-center justify-center cursor-pointer hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-primary text-xl">info</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Subject Tag -->
+<div class="absolute -top-4 -right-4 lg:-top-6 lg:-right-6 glass-card px-4 py-2 lg:px-6 lg:py-3 rounded-full shadow-lg border border-secondary/30 animate-bounce bg-white/80 backdrop-blur-sm z-10" style="transform: translateY(0px); transition: transform 0.3s;">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 lg:w-3 lg:h-3 rounded-full bg-error animate-pulse"></span>
+<span class="font-body-md font-bold text-primary text-xs lg:text-sm">LIVE RECONSTRUCTION</span>
+</div>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="slide-fieldtrips" class="slide-section lg:pl-72 pt-28 pb-12 min-h-screen" data-slide-index="6" data-slide-label="Field Trips">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-8">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary tracking-[0.2em] uppercase mb-4 block">Section 06 / Education Experience</span>
+<h2 class="font-display-lg text-headline-lg md:text-display-lg text-primary leading-tight">Պատմություն</h2>
+<p class="mt-6 text-body-lg text-outline leading-relaxed">
+                        Ընկղմվեք Հին Հայաստանի մթնոլորտում։ Մեր AI-ով աշխատող վիրտուալ էքսկուրսիաները թույլ են տալիս աշակերտներին քայլել պատմական փողոցներով և շփվել անցյալի հետ։
+                    </p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border-1.5 border-outline-variant flex items-center justify-center text-outline hover:border-primary hover:text-primary transition-all active:scale-90">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border-1.5 border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all active:scale-90">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Visual Canvas (Ancient City Experience) -->
+<div class="relative w-full aspect-[16/9] rounded-[24px] overflow-hidden shadow-[0_20px_80px_-20px_rgba(26,54,93,0.15)] group bg-surface-container">
+<!-- Main Image Asset -->
+<img alt="Ancient Armenian City AR Experience" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7A1-Gzh7_3hif2zS_UKaXxr-H6UFrCocpD87Bx49ycIJvs9fJ17SC3S5IzCu0hVWcoENnJNTDMNnm7-NWZAHb2fnYBGkW0cFatCVV3analkR-FpaVVXQL2S526rkzNAG7XWrL_Oy3BcmZqPdG75F_TMTeR8IH0tajG6-h3z2iN91a-YiOU2gBjVzfaW1K5i58Ose7UvnJPQXtFKrfELKOrHa69j2KAlyPAHj0sSXhfryXVOpESZqtKQ">
+<!-- Interface Overlays -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30 pointer-events-none"></div>
+<!-- Floating Interactive Labels (AR Simulation) -->
+<div class="absolute top-1/4 left-1/4 animate-bounce" style="animation-duration: 3s;">
+<div class="glass-panel px-4 py-2 rounded-full flex items-center gap-2 shadow-lg cursor-pointer hover:scale-105 transition-transform border border-white/40 bg-white/20 backdrop-blur-md">
+<div class="w-2 h-2 rounded-full bg-secondary animate-pulse"></div>
+<span class="text-caption font-bold text-primary">Տաճար (Temple)</span>
+</div>
+</div>
+<div class="absolute top-1/3 right-1/4 animate-bounce" style="animation-duration: 4s; animation-delay: 1s;">
+<div class="glass-panel px-4 py-2 rounded-full flex items-center gap-2 shadow-lg cursor-pointer hover:scale-105 transition-transform border border-white/40 bg-white/20 backdrop-blur-md">
+<div class="w-2 h-2 rounded-full bg-secondary animate-pulse"></div>
+<span class="text-caption font-bold text-primary">Ամֆիթատրոն</span>
+</div>
+</div>
+<!-- Bottom Interface Bar -->
+<div class="absolute bottom-8 left-8 right-8 flex justify-between items-end">
+<div class="glass-panel p-6 rounded-2xl max-w-md bg-white/30 backdrop-blur-xl border border-white/40 shadow-2xl">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: &quot;FILL&quot; 1;">history_edu</span>
+<h3 class="font-headline-md text-body-lg font-bold text-primary">Դարաշրջան. Արտաշեսյաններ</h3>
+</div>
+<p class="text-caption text-primary/80 mb-4">Ուսումնասիրեք հայկական ճարտարապետության ոսկեդարը 3D մոդելավորման և AI վերակառուցման միջոցով։</p>
+<div class="w-full h-2 bg-black/10 rounded-full overflow-hidden mb-2">
+<div class="h-full bg-secondary w-2/3 shadow-[0_0_8px_rgba(37,93,173,0.5)]"></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-[11px] font-label-caps text-primary/70 uppercase tracking-wider">Loading Knowledge Node</span>
+<span class="text-[11px] font-label-caps text-secondary font-bold">67% Complete</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-14 h-14 rounded-2xl glass-panel flex items-center justify-center text-primary hover:bg-white hover:scale-110 transition-all shadow-xl bg-white/20 backdrop-blur-md border border-white/40">
+<span class="material-symbols-outlined" style="font-size: 32px;">zoom_in</span>
+</button>
+<button class="w-14 h-14 rounded-2xl glass-panel flex items-center justify-center text-primary hover:bg-white hover:scale-110 transition-all shadow-xl bg-white/20 backdrop-blur-md border border-white/40">
+<span class="material-symbols-outlined" style="font-size: 32px;">info</span>
+</button>
+<button class="w-14 h-14 rounded-2xl bg-secondary text-white flex items-center justify-center hover:bg-primary hover:scale-110 transition-all shadow-xl">
+<span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &quot;FILL&quot; 1;">play_circle</span>
+</button>
+</div>
+</div>
+<!-- Camera HUD Corners -->
+<div class="absolute top-8 left-8 w-12 h-12 border-t-2 border-l-2 border-white/60"></div>
+<div class="absolute top-8 right-8 w-12 h-12 border-t-2 border-r-2 border-white/60"></div>
+<div class="absolute bottom-8 left-8 w-12 h-12 border-b-2 border-l-2 border-white/20"></div>
+<div class="absolute bottom-8 right-8 w-12 h-12 border-b-2 border-r-2 border-white/20"></div>
+</div>
+<!-- Bento Features -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-16">
+<div class="bg-surface-container-lowest p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white hover:-translate-y-1 transition-transform flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">view_in_ar</span>
+<h4 class="font-headline-md text-headline-md text-primary mb-3">AI նյութ</h4>
+<p class="text-body-md text-outline flex-grow">Հնագիտական տվյալների և պատմական աղբյուրների հիման վրա ստեղծված ինտերակտիվ փորձ։</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white hover:-translate-y-1 transition-transform flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">psychology</span>
+<h4 class="font-headline-md text-headline-md text-primary mb-3">AI զբոսավար</h4>
+<p class="text-body-md text-outline flex-grow">Հարմարվող վիրտուալ ուղեկցողներ, որոնք իրական ժամանակում պատասխանում են աշակերտների հարցերին՝ օգտագործելով բնական հայերեն և անգլերեն լեզուներ։</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white hover:-translate-y-1 transition-transform flex flex-col h-full">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">diversity_3</span>
+<h4 class="font-headline-md text-headline-md text-primary mb-3">Multi-User</h4>
+<p class="text-body-md text-outline flex-grow">Համատեղ վիրտուալ արկածներ, որտեղ ամբողջ դասարանները կարող են միասին ուսումնասիրել պատմությունը՝ ընդհանուր թվային միջավայրում։</p>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="slide-biolab" class="slide-section lg:ml-72 pt-32 pb-20 px-margin-mobile md:px-margin-desktop min-h-screen" data-slide-index="7" data-slide-label="Bio-Lab">
+<div class="max-w-container-max mx-auto">
+<!-- Pitch Slide Header -->
+<div class="mb-12">
+<span class="font-label-caps text-label-caps text-secondary bg-secondary/10 px-3 py-1 rounded-full mb-4 inline-block">ՍԼԱՅԴ 7</span>
+<h2 class="font-display-lg text-display-lg lg:text-display-lg text-primary leading-tight mb-4 bio-gradient-text">Կենսաբ.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Ինտերակտիվ կենսաբանություն: Միկրոյից մինչև մակրո մակարդակի ուսումնասիրություն Արարատ AI հարթակում:
+                </p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Main Visual Feature -->
+<div class="col-span-12 lg:col-span-8 group relative overflow-hidden rounded-[24px] bg-white shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] aspect-[16/9] opacity-100">
+<div class="absolute inset-0 z-0">
+<img alt="3D cell visualization" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnHSxrFqFDUjoLglRbdUKD1RpfAZFQI53Cpxx662fw-Xl1SiWNqfDf0AkZdgSgpB9pUk2YuWpAhqVQ3t2QS4zfBtGHC4MWyxWDPVBiSP2dUdnCAGgnyAHaLkz9nxgtEvZd3B0aqYTQlclE6TQFPFTTs4FlQt_lzAtBMFPrYhQYP1Kc5TYJ6NXstXnLlNpQ-HUp8VlYMsdwos0334BJQ4VoentJe5ajBOA0QkifHggWZF0zwkStPaf8MQ">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+</div>
+<!-- Interactive Hotspots (Mocked) -->
+<div class="absolute top-1/4 left-1/3 z-10 animate-float">
+<div class="glass-panel p-4 rounded-xl flex items-center gap-3 cursor-pointer hover:bg-white/90 transition-all">
+<div class="w-3 h-3 rounded-full bg-secondary shadow-[0_0_10px_#255dad]"></div>
+<span class="font-label-caps text-primary">Միջուկ (Nucleus)</span>
+</div>
+</div>
+<div class="absolute bottom-8 left-8 z-20">
+<div class="glass-panel px-6 py-4 rounded-2xl" style="transform: scale(1) translateY(0px); box-shadow: none;">
+<p class="font-headline-md text-headline-md text-primary mb-1">Interactive DNA Rendering</p>
+<p class="text-on-surface-variant font-body-md">Real-time manipulation of genetic sequences with AI-guided explanations.</p>
+</div>
+</div>
+</div>
+<!-- Feature Cards Stack -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter opacity-100">
+<!-- AI Insight Card -->
+<div class="p-8 rounded-[24px] bg-primary text-on-primary shadow-xl flex flex-col justify-between h-full">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6" style="font-variation-settings: &quot;FILL&quot; 1;">psychology</span>
+<h3 class="font-headline-md text-headline-md mb-4 leading-tight">AI Adaptive Learning</h3>
+<p class="font-body-md opacity-80">
+                                Անհատականացված բարդության մակարդակ՝ հիմնված աշակերտի առաջընթացի վրա:
+                            </p>
+</div>
+<div class="mt-8 pt-6 border-t border-white/10">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-caps text-[10px] uppercase tracking-wider opacity-60">Accuracy</span>
+<span class="font-label-caps text-[10px] uppercase tracking-wider text-secondary-container">99.2%</span>
+</div>
+<div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container rounded-full" style="width: 99.2%"></div>
+</div>
+</div>
+</div>
+<!-- Tool Card -->
+<div class="p-8 rounded-[24px] bg-white shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-outline-variant/20">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary">view_in_ar</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-primary">AR Anatomy</h4>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">
+                            Մարդու անատոմիայի և բջջային կառուցվածքների եռաչափ ուսումնասիրություն:
+                        </p>
+<a class="inline-flex items-center gap-2 text-secondary font-semibold hover:underline group" href="#">
+                            Գործարկել մոդելը
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Secondary Info Row -->
+<div class="col-span-12 md:col-span-6 lg:col-span-3 p-6 rounded-[24px] bg-surface-container-low border border-white opacity-100">
+<span class="material-symbols-outlined text-secondary mb-4">biotech</span>
+<h5 class="font-headline-md text-headline-md text-primary text-xl mb-2">Micro-Lab</h5>
+<p class="text-caption font-caption text-on-surface-variant">Վիրտուալ մանրադիտակային հետազոտություններ բարձր լուծաչափով:</p>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-3 p-6 rounded-[24px] bg-surface-container-low border border-white opacity-100">
+<span class="material-symbols-outlined text-secondary mb-4">travel_explore</span>
+<h5 class="font-headline-md text-headline-md text-primary text-xl mb-2">Macro-Ecosystems</h5>
+<p class="text-caption font-caption text-on-surface-variant">Էկոհամակարգերի սիմուլյացիա և կլիմայական փոփոխությունների մոդելավորում:</p>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-3 p-6 rounded-[24px] bg-surface-container-low border border-white opacity-100">
+<span class="material-symbols-outlined text-secondary mb-4">history_edu</span>
+<h5 class="font-headline-md text-headline-md text-primary text-xl mb-2">Heritage Integration</h5>
+<p class="text-caption font-caption text-on-surface-variant">Հայաստանի կենսաբազմազանության և էնդեմիկ տեսակների ուսումնասիրություն:</p>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-3 p-6 rounded-[24px] bg-surface-container-low border border-white opacity-100">
+<span class="material-symbols-outlined text-secondary mb-4">quiz</span>
+<h5 class="font-headline-md text-headline-md text-primary text-xl mb-2">AI Assessment</h5>
+<p class="text-caption font-caption text-on-surface-variant">Գիտելիքների ակնթարթային ստուգում ինտերակտիվ թեստերի միջոցով:</p>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="slide-geomaps" class="slide-section lg:ml-72 pt-24 pb-12 px-margin-mobile md:px-margin-desktop min-h-screen" data-slide-index="8" data-slide-label="Geo-Maps">
+<section class="max-w-container-max mx-auto space-y-12">
+<!-- Headline Section -->
+<header class="space-y-4">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-caps text-label-caps tracking-widest uppercase">Smart Maps Slide</span>
+</div>
+<h2 class="font-display-lg text-headline-lg md:text-display-lg text-primary max-w-3xl">Քարտեզ</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl"><strong data-start="0" data-end="28" data-is-only-node="">Խելացի աշխարհագրություն․</strong> տվյալներով կառավարվող դինամիկ վիզուալիզացիաներ, որոնք սովորական քարտեզները վերածում են կենդանի կրթական էկոհամակարգերի։</p>
+</header>
+<!-- Main Interactive Display (Bento Grid) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Large Map Central Visual -->
+<div class="lg:col-span-8 group relative overflow-hidden rounded-[24px] bg-primary-container shadow-[0_10px_40px_0_rgba(26,54,93,0.1)] h-[500px] md:h-[600px] flex items-center justify-center">
+<!-- Dynamic WebGL-like Map Placeholder (Using Data Asset) -->
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-screen opacity-90 transition-transform duration-700 group-hover:scale-105" data-location="Armenia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZFt6_Yp1KT_1rYQZ6lXb4ftQuOJk1Zrynh1dln8OI22PilJkSEHAiUFg6M_zVpv-ludCyKP42N5T2AiUx-ZEd4W4F4cJVIoST8gCt-6aaS1y_t5B9uhJrMW5YUtkJoqUeEWzcIaBGyS8eOrDrINZd95wVkaX5RNrR83iTiPSCU552kPanA_XkbPM-JcZzUgp5QsjB9hD80ss-iHHsWNuoUrJjz_bKGUOLMuTe7OEwAXpI0VvDwb-aXA">
+<!-- Overlay UI Elements -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent pointer-events-none"></div>
+<div class="absolute top-6 left-6 flex flex-wrap gap-3">
+<div class="glass-card px-4 py-2 rounded-full flex items-center gap-2 text-primary font-semibold text-xs whitespace-nowrap bg-white/80 backdrop-blur-md">
+<span class="w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+                            Live Data Feed
+                        </div>
+<div class="glass-card px-4 py-2 rounded-full text-primary font-semibold text-xs whitespace-nowrap bg-white/80 backdrop-blur-md">
+                            Yerevan Nexus
+                        </div>
+</div>
+<!-- Tech Legend -->
+<div class="absolute bottom-8 right-8 glass-card p-6 rounded-2xl w-64 space-y-4 shadow-xl border-white/30 backdrop-blur-2xl bg-white/90">
+<h4 class="font-headline-md text-xs text-primary uppercase tracking-wider font-bold truncate">Spatial Intelligence</h4>
+<div class="space-y-3">
+<div class="flex justify-between items-center">
+<span class="text-xs text-outline">Accuracy</span>
+<span class="text-xs font-bold text-secondary">99.8%</span>
+</div>
+<div class="h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[99.8%]"></div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs text-outline">Layering</span>
+<span class="text-xs font-bold text-secondary">AR Active</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Statistics & Info -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<!-- Card 1: Dynamic Data -->
+<div class="bg-white p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">query_stats</span>
+</div>
+<h3 class="font-headline-md text-primary mb-2">Տվյալների վրա հիմնված</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Real-time integration of climate, population, and topographic data.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-xl flex items-center justify-center text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined">layers</span>
+</div>
+<div>
+<p class="font-bold text-primary">12+ Layers</p>
+<p class="text-xs text-outline">Customizable UI nodes</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center text-on-primary-fixed shrink-0">
+<span class="material-symbols-outlined">touch_app</span>
+</div>
+<div>
+<p class="font-bold text-primary">Interactive Nodes</p>
+<p class="text-xs text-outline">Tactile exploration</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: AI Vision -->
+<div class="bg-primary-container p-8 rounded-[24px] text-white shadow-xl relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-secondary rounded-full blur-[80px] opacity-40"></div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-caps text-xs tracking-widest text-on-primary-container uppercase">AI Core</span>
+</div>
+<h3 class="font-headline-md text-on-primary mb-4 leading-tight">Predictive Geography</h3>
+<p class="text-on-primary-container text-sm leading-relaxed mb-6">
+                            Our AI simulates tectonic shifts, historical border changes, and future urban growth in interactive VR.
+                        </p>
+<button class="w-full bg-white text-primary py-3 rounded-xl font-bold hover:bg-secondary-fixed transition-colors">
+                            Explore Bio-Maps
+                        </button>
+</div>
+</div>
+</div>
+<!-- Bottom Narrative Block -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center bg-surface-container-low p-8 rounded-[24px]">
+<div class="md:col-span-2">
+<p class="font-body-lg text-primary italic leading-relaxed border-l-4 border-secondary pl-6">
+                        "Մեր նպատակն է աշխարհագրությունը դարձնել ոչ թե անգիր անելու առարկա, այլ հետազոտման կենդանի հարթակ:"
+                    </p>
+</div>
+<div class="flex justify-end">
+<div class="flex -space-x-4">
+<div class="w-12 h-12 rounded-full border-4 border-surface-container-low overflow-hidden bg-outline">
+<img class="w-full h-full object-cover" data-alt="A portrait of a young Armenian woman, an educational tech expert, with a confident smile, in a modern bright office environment, high-end photography, soft cinematic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJri4Q1rUgMlA8mhdIQhksD4uXXakrph_5UG3VZpkcMizMXBarN4APB2qPYDckWyDpqKeEbLIxF7JWumcyYqMcGDuRz9CyLZMowkKn1fKOyd3K9LPdSSRSzYTcDIeV2Yy0wgp1z78U8-_PFKdmmPGTqmGIIdl_c5NVcNMs3fONW2qd8apqcujcf7w2zfwlfSM7wOcKPp0p12_yVTfGC83qRvH31Ylhj5jBso-qYz7O9ctDNQY164Adqw">
+</div>
+<div class="w-12 h-12 rounded-full border-4 border-surface-container-low overflow-hidden bg-outline">
+<img class="w-full h-full object-cover" data-alt="A portrait of a male data scientist of Armenian heritage, wearing glasses, thoughtful expression, tech-forward aesthetic, minimalist background with soft blue tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR4F-sNTEdvjrWgVvVlnKgfghmR8iqOROcGozwcVVn0wy-IQnq_vFBU7EVJTVgUMFV66FvISlOin2-SkVO8uEd3pJY8MJThkIlAK5k3-kwvrBENPf275ytDvkTr5l_5ED1TI11uBD3jOcvLAnGVIMjDw6essPIeJWnfj0jHbcX6yTWBgTkYf_QgTDeaXl5Sa8Biqzwj1WEUpQrBojaNsVL2lWog_TSFK7vcYCJOreAsW9HZKyHINefRg">
+</div>
+<div class="w-12 h-12 rounded-full border-4 border-surface-container-low flex items-center justify-center bg-primary text-white text-xs font-bold">
+                            +14
+                        </div>
+</div>
+</div>
+</div>
+</section>
+
+</section>
+
+<section id="slide-inclusive" class="slide-section lg:ml-72 mt-20 p-margin-mobile md:p-margin-tablet lg:p-margin-desktop max-w-container-max mx-auto" data-slide-index="9" data-slide-label="Inclusive Education">
+<!-- Hero Section -->
+<header class="mb-16 transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center gap-4 mb-4">
+<div class="h-1 w-12 bg-secondary rounded-full"></div>
+<span class="font-label-caps text-secondary uppercase tracking-widest">Կրթություն բոլորի համար</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-6 max-w-3xl leading-tight">
+                Ներառական կրթություն. <span class="text-secondary">Արհեստական բանականությունը</span> որպես հավասար հնարավորությունների գրավական
+            </h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl">
+                Մենք ստեղծում ենք միջավայր, որտեղ յուրաքանչյուր երեխա, անկախ իր ֆիզիկական կամ ճանաչողական առանձնահատկություններից, կարող է բացահայտել իր ողջ պոտենցիալը:
+            </p>
+</header>
+<!-- Main Bento Content -->
+<section class="bento-grid">
+<!-- Visionary Visual Block -->
+<div class="col-span-12 lg:col-span-8 rounded-[24px] overflow-hidden relative min-h-[400px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] transition-all duration-700 opacity-100 translate-y-0">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A heart-warming, high-quality photograph of a modern Armenian classroom where children of diverse abilities are learning together using tablets and AR glasses. The lighting is soft and golden, creating a hopeful and premium atmosphere. In the background, subtle AI data visualizations float, symbolizing the supportive technology that bridges learning gaps." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcY_lxzuYEdFjaQlcaQLrEjQQGHC885TjquMoSvhlQ5CMOEyNxSxmM0IfJzPDnmwly6_l5xywMLvLJFON7tKlZMFtWggsonn4-WHLtx7AvE1uetwfdq3sv-cz3hdS3CSwvB-NM93r1bQHhJUQAny2d_SsHRawHWNB1AOE85P3Yce9QYIyGjz93OfR4d9TJJFhyvN7dLzCC4aOZ52-5cI8K4mEizJb34fXeqGYcFkTCsZYHKEzTfvL9fg">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+</div>
+<div class="absolute bottom-0 left-0 p-8 z-10">
+<div class="flex items-center gap-2 mb-4 bg-white/20 backdrop-blur-md px-4 py-1 rounded-full border border-white/30 w-fit">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'FILL' 1;">universal_accessibility</span>
+<span class="text-white text-xs font-label-caps">Ամբողջական Հասանելիություն</span>
+</div>
+<h2 class="text-white font-headline-md text-headline-md mb-2">Անհատականացված ուսումնական պլաններ</h2>
+<p class="text-white/80 font-body-md max-w-lg">AI-ն ավտոմատ կերպով հարմարեցնում է բարդության մակարդակը և մատուցման ձևը՝ հիմնվելով աշակերտի ընկալման տեմպի վրա:</p>
+</div>
+</div>
+<!-- Autism Block (Minimalist) -->
+<div class="col-span-12 lg:col-span-4 glass-card p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] flex flex-col justify-between group hover:border-secondary/50 transition-all duration-300 duration-700 opacity-100 translate-y-0">
+<div>
+<div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 600;">filter_center_focus</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Աուտիզմի սպեկտր</h3>
+<p class="font-body-md text-on-surface-variant">Ինտերֆեյսի պարզեցում՝ նվազագույն շեղող ազդակներով: Կանխատեսելի ռիթմ և վիզուալ հաջորդականությունների վրա հիմնված ուսուցում:</p>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/30 flex items-center gap-2 text-secondary font-semibold cursor-pointer">
+<span class="">Մանրամասն</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+<!-- Dyslexia Block -->
+<div class="col-span-12 lg:col-span-4 glass-card p-8 rounded-[24px] shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] flex flex-col justify-between border-l-4 border-l-secondary transition-all duration-700 opacity-100 translate-y-0">
+<div>
+<div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary mb-6">
+<span class="material-symbols-outlined">text_fields</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Դիսլեքսիա</h3>
+<ul class="space-y-3 font-body-md text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+<span class="">Հատուկ OpenDyslexic տառատեսակներ</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+<span class="">Տեքստի վերածում ձայնի (TTS)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-base">check_circle</span>
+<span class="">Տողերի բարձր հակադրություն</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Hearing & Vision Block -->
+<div class="col-span-12 lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6 transition-all duration-700 opacity-100 translate-y-0">
+<!-- Hearing -->
+<div class="bg-primary-container p-8 rounded-[24px] text-white shadow-lg overflow-hidden relative">
+
+<div class="relative z-10">
+<span class="material-symbols-outlined text-secondary-container text-4xl mb-6">hearing</span>
+<h3 class="font-headline-md text-headline-md mb-4">Լսողություն</h3>
+<p class="text-on-primary-container font-body-md">Իրական ժամանակում սուբտիտրերի ստեղծում բոլոր վիդեո դասերի համար և ժեստերի լեզվի ավատարների ինտեգրում:</p>
+</div>
+</div>
+<!-- Vision -->
+<div class="bg-surface-container-highest p-8 rounded-[24px] border border-outline-variant/30 flex flex-col justify-center">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl">visibility</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Տեսողություն</h3>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Խոշորացված տեքստեր, բարձր հակադրությամբ թեմաներ և ձայնային ամբողջական նավիգացիա:</p>
+<div class="flex gap-2">
+<div class="h-8 w-8 rounded-full bg-black border-2 border-white"></div>
+<div class="h-8 w-8 rounded-full bg-yellow-400 border-2 border-white"></div>
+<div class="h-8 w-8 rounded-full bg-white border-2 border-primary"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature List with Micro-interactions -->
+<section class="mt-24">
+<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-16">Ինչո՞ւ է Ararat AI-ն տարբերվում</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center transition-all duration-700 opacity-0 translate-y-10">
+<div class="group">
+<div class="w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary text-4xl">psychology</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-primary mb-3">Էմոցիոնալ AI</h4>
+<p class="font-body-md text-on-surface-variant">Համակարգը ճանաչում է աշակերտի հոգնածությունը կամ սթրեսը և առաջարկում դադարներ:</p>
+</div>
+<div class="group">
+<div class="w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary text-4xl">family_restroom</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-primary mb-3">Ծնողական հարթակ</h4>
+<p class="font-body-md text-on-surface-variant">Մանրամասն հաշվետվություններ առաջադիմության և սպեցիֆիկ կարիքների վերաբերյալ:</p>
+</div>
+<div class="group">
+<div class="w-20 h-20 bg-white shadow-xl rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary text-4xl">verified</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-primary mb-3">Սերտիֆիկացված</h4>
+<p class="font-body-md text-on-surface-variant">Համապատասխանում է կրթության նախարարության ներառական չափանիշներին:</p>
+</div>
+</div>
+</section>
+<!-- Final CTA for stakeholders -->
+<section class="mt-24 bg-white p-12 rounded-[32px] shadow-2xl border border-primary/5 text-center relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary/5 rounded-full blur-3xl transition-all duration-700 opacity-0 translate-y-10"></div>
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl transition-all duration-700 opacity-0 translate-y-10"></div>
+<div class="relative z-10 max-w-3xl mx-auto transition-all duration-700 opacity-0 translate-y-10">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Պատրա՞ստ եք փոխել կրթության ապագան</h2>
+<p class="font-body-lg text-on-surface-variant mb-10">Միացեք մեզ՝ ստեղծելու հավասար հնարավորություններ յուրաքանչյուր հայ երեխայի համար:</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-white px-10 py-4 rounded-2xl font-body-lg font-bold hover:bg-secondary transition-all shadow-lg active:scale-95">Ներդրողների համար</button>
+<button class="border-2 border-primary text-primary px-10 py-4 rounded-2xl font-body-lg font-bold hover:bg-primary/5 transition-all active:scale-95">Դիտել Դեմոն</button>
+</div>
+</div>
+</section>
+
+</section>
+
+<section id="slide-usage" class="slide-section pt-32 pb-24 lg:pl-72 px-margin-mobile md:px-margin-tablet lg:pr-margin-desktop max-w-container-max mx-auto min-h-screen" data-slide-index="10" data-slide-label="Usage Examples">
+<!-- Header Section -->
+<header class="mb-16">
+<div class="flex items-center gap-4 mb-4">
+<span class="h-[2px] w-12 bg-secondary"></span>
+<p class="font-label-caps text-label-caps uppercase tracking-widest text-secondary">Demonstrating Impact</p>
+</div>
+<h1 class="font-headline-lg text-headline-lg md:text-display-lg text-primary mb-6">Օգտագործման օրինակներ</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Ինչպես է Ararat AI-ը վերափոխում ուսումնական գործընթացը տարբեր առարկաների շրջանակներում՝ ապահովելով ներգրավվածության նոր մակարդակ:
+            </p>
+</header>
+<!-- Main Bento Content -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+<!-- Literature Card -->
+<section class="group relative bg-surface-container-lowest rounded-[24px] overflow-hidden shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white/20 inner-glow transition-all duration-500 hover:shadow-2xl">
+<div class="p-8 pb-0">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-primary-fixed rounded-xl text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Գրականություն</h2>
+</div>
+<p class="font-body-md text-on-surface-variant mb-8">
+                        Հովհաննես Թումանյանի հեքիաթների աշխարհը կենդանանում է AI գեներացված պատկերների և ինտերակտիվ միջավայրի շնորհիվ:
+                    </p>
+</div>
+<div class="relative h-96 mx-8 mb-8 rounded-2xl overflow-hidden bg-surface-container-high shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A magical and vibrant illustrative visual representation of Hovhannes Tumanyan's fairy tale world. In the foreground, a beautifully detailed Armenian village house with stone walls and wooden balconies. Characters from 'Anban Huri' and 'The Master and the Worker' are rendered in a modern 3D Pixar-like animated style, interacting with glowing AI interface elements. The lighting is golden hour, warm and inviting, with a focus on institutional modernism and cultural heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCarQGU6LWoCVDnna7IEWoCj2sgWHaS6HtqW_hKhzJmnX1jbGnSg4zzvV6TeiiLHKNItC1cCFNDFDgHtl5V2r9y7fb0yj0Iycdt5z6e60hB857vJROlmDlMiibudkUi-V4UT82lWuf33dP0hw8QKJzAx8nLQvMLTQAtM0xj27Fh-nbm-siwyWlTw7Kj3vzGN1SOPcHrldHT74m3YE6vfuPgC7owifdmRkTmKdbkryue3WfUz7kZyeRl7w">
+<!-- Interactive Overlay Elements -->
+<div class="absolute inset-0 pointer-events-none p-6 flex flex-col justify-end gap-3">
+<div class="glass-effect p-4 rounded-xl max-w-[280px] animate-float">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-secondary text-sm">psychology</span>
+<span class="font-label-caps text-[10px] text-secondary font-bold uppercase">AI Analysis</span>
+</div>
+<p class="text-xs text-on-surface leading-tight">
+                                «Շունն ու Կատուն» - Բնութագրում և բարոյախոսություն
+                            </p>
+</div>
+<div class="glass-effect p-4 rounded-xl max-w-[220px] ml-auto">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-error animate-pulse"></div>
+<span class="text-xs font-bold text-on-surface">Ինտերակտիվ տուն</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-8 pb-8 flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-caption font-bold">3D միջավայր</span>
+<span class="px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-caption font-bold">Կերպարների վերլուծություն</span>
+<span class="px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-caption font-bold">Աուդիո գիրք</span>
+</div>
+</section>
+<!-- Chemistry/Science Card -->
+<section class="group relative bg-surface-container-lowest rounded-[24px] overflow-hidden shadow-[0_10px_40px_0_rgba(26,54,93,0.05)] border border-white/20 inner-glow transition-all duration-500 hover:shadow-2xl">
+<div class="p-8 pb-0">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-secondary-container rounded-xl text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">biotech</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Բնագիտություն</h2>
+</div>
+<p class="font-body-md text-on-surface-variant mb-8">
+                        Անվտանգ քիմիական փորձեր և մոլեկուլների 3D մոդելավորում՝ աբստրակտ հասկացությունները տեսանելի դարձնելու համար:
+                    </p>
+</div>
+<div class="relative h-96 mx-8 mb-8 rounded-2xl overflow-hidden bg-primary overflow-hidden">
+<!-- WebGL Shader Background Replacement -->
+
+<!-- Foreground 3D UI -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none p-12">
+<div class="relative w-full h-full flex items-center justify-center">
+<div class="w-48 h-48 bg-secondary/20 rounded-full blur-3xl animate-pulse"></div>
+<img class="relative z-10 w-64 h-64 object-contain animate-float" data-alt="A highly scientific, premium quality 3D molecular structure of DNA or a complex organic molecule. The rendering is ultra-clear with glass-like materials and glowing connection points. Floating around it are holographic data panels in Armenian language, showing chemical properties. The lighting is clinical and professional, using deep primary blues and soft cyan highlights. This represents the AI bio-lab interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRQExFMPwkhYXGW7Je7JMsS5Nj8YCtyVPmyqLF8j6moi3NbvajnScvFs-k4w5BuH5Xqe4tb0jbFWLOcqWGRlxHm1GR04m77GJ5TRxEZsVa-xL-cSXHKfRt5WCddqVp_ljnYReeMCKSo4Nm2QqIr6n3Uf8NkQSFrMCBJaQaHKzZu8nQ4PzP9qk4gC6QQWE1q3b1MzFhUdlAwp0y_3CToYQ1vyLvli5KxrS3H9kwZShzMZEdBeX-hZn_Bg">
+</div>
+</div>
+<!-- Safety Badge -->
+<div class="absolute top-6 right-6 flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20">
+<span class="material-symbols-outlined text-green-400 text-sm">verified_user</span>
+<span class="text-white text-xs font-bold uppercase tracking-widest">Safe Simulation</span>
+</div>
+<!-- Data Overlay -->
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+<div class="bg-primary-container/80 backdrop-blur-md p-4 rounded-xl border border-white/10 w-48">
+<div class="h-1 w-full bg-white/20 rounded-full mb-3">
+<div class="h-1 w-3/4 bg-secondary rounded-full"></div>
+</div>
+<p class="text-[10px] text-on-primary-container font-bold">Ռեակցիայի ընթացքը: 75%</p>
+</div>
+<div class="flex flex-col gap-2">
+<div class="w-10 h-10 rounded-lg bg-white/5 backdrop-blur-lg flex items-center justify-center text-white border border-white/10">
+<span class="material-symbols-outlined">add</span>
+</div>
+<div class="w-10 h-10 rounded-lg bg-white/5 backdrop-blur-lg flex items-center justify-center text-white border border-white/10">
+<span class="material-symbols-outlined">remove</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-8 pb-8 flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-caption font-bold">Մոլեկուլային դիտարկում</span>
+<span class="px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-caption font-bold">Վիրտուալ լաբորատորիա</span>
+<span class="px-4 py-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full text-caption font-bold">AI գիտաշխատող</span>
+</div>
+</section>
+</div>
+<!-- Call to Action / Feature List -->
+<section class="mt-gutter grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-8 rounded-[24px] bg-primary text-on-primary flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">speed</span>
+<h3 class="font-headline-md text-xl">Արագ ադապտացիա</h3>
+<p class="text-on-primary-container text-body-md">AI-ը հարմարվում է յուրաքանչյուր աշակերտի տեմպին՝ առաջարկելով անհատականացված նյութեր:</p>
+</div>
+<div class="p-8 rounded-[24px] bg-surface-container-high border border-outline-variant/30 flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary">diversity_3</span>
+<h3 class="font-headline-md text-xl text-primary">Համագործակցություն</h3>
+<p class="text-on-surface-variant text-body-md">Թիմային աշխատանքի հնարավորություն վիրտուալ տարածություններում և նախագծային ուսուցում:</p>
+</div>
+<div class="p-8 rounded-[24px] bg-surface-container-high border border-outline-variant/30 flex flex-col gap-4">
+<span class="material-symbols-outlined text-4xl text-primary">monitoring</span>
+<h3 class="font-headline-md text-xl text-primary">Արդյունավետություն</h3>
+<p class="text-on-surface-variant text-body-md">Ուսուցիչների համար նախատեսված վերլուծական գործիքներ՝ առաջադիմությունը հետևելու համար:</p>
+</div>
+</section>
+
+</section>
+</div>
+
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline-variant/30 w-full py-8 lg:pl-72">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-label-caps text-label-caps text-primary font-bold tracking-widest">AI EDUCATION</span>
+<p class="font-caption text-caption text-outline">© 2024 Ararat AI Interactive Education. Բոլոր իրավունքները պաշտպանված են:</p>
+</div>
+<div class="flex gap-gutter items-center flex-wrap justify-center">
+<a class="font-caption text-caption text-outline hover:text-secondary underline decoration-secondary transition-all" href="#">Investors</a>
+<a class="font-caption text-caption text-outline hover:text-secondary underline decoration-secondary transition-all" href="#">Armenian Ministry of Education</a>
+<a class="font-caption text-caption text-outline hover:text-secondary underline decoration-secondary transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+
+<!-- Pitch Navigator: smooth scroll + scrollspy -->
+<script>
+(function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('#pitch-nav .nav-link'));
+    var sections = links.map(function (l) {
+        return document.getElementById(l.getAttribute('data-target'));
+    });
+
+    links.forEach(function (link) {
+        link.addEventListener('click', function (e) {
+            e.preventDefault();
+            var target = document.getElementById(link.getAttribute('data-target'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    var toggle = document.getElementById('nav-toggle');
+    var nav = document.getElementById('pitch-nav');
+    if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+        });
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            var link = links[sections.indexOf(entry.target)];
+            if (!link) return;
+            if (entry.isIntersecting) {
+                links.forEach(function (l) { l.classList.remove('active'); });
+                link.classList.add('active');
+            }
+        });
+    }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
+
+    sections.forEach(function (s) { if (s) observer.observe(s); });
+})();
+</script>
+
+<!-- Per-slide interaction scripts (each scoped in its own closure) -->
+<script>
+// --- from code.html (Intro) ---
+(function () {
+document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.animate-fade-in-up');
+            elements.forEach((el) => {
+                el.style.opacity = '1';
+            });
+        });
+})();
+
+// --- from code (1).html (The Problem) ---
+(function () {
+document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+})();
+
+// --- from code (2).html (Smart Book) ---
+(function () {
+// Simple scroll reveal effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            observer.observe(section);
+        });
+
+        // Add subtle mouse move parallax for the main image container
+        const card = document.querySelector('.image-shadow');
+        if (card) {
+            document.addEventListener('mousemove', (e) => {
+                const xAxis = (window.innerWidth / 2 - e.pageX) / 50;
+                const yAxis = (window.innerHeight / 2 - e.pageY) / 50;
+                card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+            });
+            
+            card.style.transition = 'transform 0.1s ease-out';
+        }
+})();
+
+// --- from code (3).html (Platforms) ---
+(function () {
+// Smooth reveal on scroll for modules
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.grid > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+})();
+
+// --- from code (4).html (AR History) ---
+(function () {
+// Simple scroll interaction for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Hover effect for glass cards logic
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+                card.style.transition = 'transform 0.3s ease';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+})();
+
+// --- from code (5).html (Field Trips) ---
+(function () {
+// Simple scroll interaction for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+        });
+
+        // Hover effect for image canvas
+        const canvas = document.querySelector('.group');
+        canvas.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            // Interactive mouse track effect logic could go here
+        });
+})();
+
+// --- from code (6).html (Bio-Lab) ---
+(function () {
+// Smooth scaling effect for cards on hover
+        document.querySelectorAll('.glass-panel').forEach(panel => {
+            panel.addEventListener('mouseenter', () => {
+                panel.style.transform = 'scale(1.02) translateY(-4px)';
+                panel.style.boxShadow = '0 20px 40px rgba(0,0,0,0.1)';
+            });
+            panel.addEventListener('mouseleave', () => {
+                panel.style.transform = 'scale(1) translateY(0)';
+                panel.style.boxShadow = 'none';
+            });
+        });
+
+        // Simple Fade-in Observer
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.grid > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+            observer.observe(el);
+        });
+})();
+
+// --- from code (7).html (Geo-Maps) ---
+(function () {
+document.querySelectorAll('.cursor-pointer').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                el.style.transform = 'translateY(-2px)';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'translateY(0)';
+            });
+        });
+})();
+
+// --- from code (8).html (Inclusive Education) ---
+(function () {
+// Simple intersection observer for reveal animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.glass-card, section > div, header').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+})();
+
+// --- from code (9).html (Usage Examples) ---
+(function () {
+// Simple scale effect for interactions
+        document.querySelectorAll('.cursor-pointer, button').forEach(el => {
+            el.addEventListener('mousedown', () => el.classList.add('scale-95'));
+            el.addEventListener('mouseup', () => el.classList.remove('scale-95'));
+            el.addEventListener('mouseleave', () => el.classList.remove('scale-95'));
+        });
+})();
+</script>
+
+</body>
+</html>
